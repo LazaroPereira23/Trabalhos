@@ -380,7 +380,7 @@ exceto posteriormente para revisão final do código, toda a sessão <body> foi 
 // Math.abs devolve o valor modular do número
                 complexo = (Math.abs(delta)) ** 0.5;
                 divisor = 2 * a;
-                resposta1.innerText = (`Resultado: x = { ${(-b)/(divisor)} + ${((complexo.toFixed(2))/(divisor)).toFixed(2)}i e ${(-b)/(divisor)} - ${((complexo.toFixed(2))/(divisor)).toFixed(2)}i }`);
+                resposta1.innerText = (`Resultado: x = {${(-b)/(divisor)} + ${((complexo.toFixed(2))/(divisor)).toFixed(2)}i e ${(-b)/(divisor)} - ${((complexo.toFixed(2))/(divisor)).toFixed(2)}i}`);
                 passosDiv.innerText = `Como a ≠ 0, temos uma equação de 2° grau. Agora, temos que olhar para o Δ(delta), dado por Δ = b² - 4ac, substituindo, Δ = (${b})² - 4(${a})(${c}) = ${delta.toFixed(2)}. 
                 Como Δ < 0, essa equação vai gerar raízes complexas, com parte imaginária, por tanto separamos a raiz em duas raizes, uma real e outra imaginária, formando a parte imaginária do número: 
                 √${delta.toFixed(2)} = √${Math.abs(delta.toFixed(2))} . √-1; √-1 = i (Unidade imaginária). Segundo as propriedades das operações complexas, devemos então simplificar os números reais sem mexer no número imaginário, que é representado por i. 
